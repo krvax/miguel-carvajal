@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="{{ profile.name }} — {{ profile.title }}. Especializado en plataformas AI/LLM, Kubernetes, AWS y SRE.">
+    <meta name="keywords" content="SRE, Cloud Engineer, AI Platform, Kubernetes, AWS, DevOps, Mexico City">
+    <meta name="author" content="{{ profile.name }}">
+    <title>{{ profile.name }} | {{ profile.title }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blobs" aria-hidden="true"></div>
+
+    <!-- ── Navigation ─────────────────────────────────────────── -->
+    <nav class="glass-nav" id="main-nav">
+        <div class="container">
+            <a href="#" class="logo" aria-label="Home">MC<span class="logo-dot">.</span></a>
+            <div class="nav-links" id="nav-links">
+                <a href="#about">{{ ui.nav_bio }}</a>
+                <a href="#projects">{{ ui.nav_projects }}</a>
+                <a href="#skills">{{ ui.nav_skills }}</a>
+                <a href="/download-cv" class="nav-cta">{{ ui.nav_cv }}</a>
+                <a href="{{ ui.lang_toggle_url }}" class="lang-toggle">{{ ui.lang_toggle_text }}</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ── Hero Section ───────────────────────────────────────── -->
+    <header class="hero container" id="about">
+        <div class="hero-content">
+            <div class="hero-badge">{{ ui.hero_badge }}</div>
+            <h1>{{ ui.hero_greeting }} <span class="accent shimmer">{{ profile.name }}</span></h1>
+            <p class="subtitle">{{ profile.title }}</p>
+            <p class="bio">{{ profile.bio }}</p>
+            <div class="cta-group">
+                <a href="/download-cv" class="btn primary" id="download-cv-btn">
+                    {{ ui.btn_cv }}
+                </a>
+                <a href="{{ profile.social.github }}" class="btn secondary" target="_blank" rel="noopener" id="github-btn">
+                    GitHub
+                </a>
+                <a href="{{ profile.social.linkedin }}" class="btn secondary" target="_blank" rel="noopener" id="linkedin-btn">
+                    LinkedIn
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ── Projects Section ───────────────────────────────────── -->
+    <section id="projects" class="container section">
+        <h2 class="section-title">{{ ui.projects_title }}</h2>
+        <p class="section-subtitle">{{ ui.projects_subtitle }}</p>
+        <div class="projects-grid">
+            {% for project in projects %}
+            <div class="project-card glass fade-in-up" style="animation-delay: {{ loop.index0 * 0.1 }}s">
+                <div class="card-content">
+                    <div class="card-header">
+                        <span class="card-icon">{{ project.icon }}</span>
+                        <span class="category">{{ project.category }}</span>
+                    </div>
+                    <h3>{{ project.title }}</h3>
+                    <p>{{ project.description }}</p>
+                    <a href="{{ project.link }}" class="project-link" target="_blank" rel="noopener">
+                        {{ ui.btn_project }} <span class="arrow">&rarr;</span>
+                    </a>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </section>
+
+    <!-- ── Skills Section ─────────────────────────────────────── -->
+    <section id="skills" class="container section">
+        <h2 class="section-title">{{ ui.skills_title }}</h2>
+        <p class="section-subtitle">{{ ui.skills_subtitle }}</p>
+        <div class="skills-grid">
+            {% for category, items in skills.items() %}
+            <div class="skill-group glass fade-in-up" style="animation-delay: {{ loop.index0 * 0.12 }}s">
+                <h3>{{ category }}</h3>
+                <div class="skill-tags">
+                    {% for skill in items %}
+                    <span class="tag">{{ skill }}</span>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </section>
+
+    <!-- ── Footer ─────────────────────────────────────────────── -->
+    <footer class="container">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="{{ profile.social.github }}" target="_blank" rel="noopener">GitHub</a>
+                <a href="{{ profile.social.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="mailto:{{ profile.email }}">Email</a>
+                <a href="/download-cv">{{ ui.btn_cv }}</a>
+            </div>
+            <p>&copy; {{ datetime.datetime.now().year }} {{ profile.name }}</p>
+            <p class="footer-tagline">{{ ui.footer_made_with }}</p>
+        </div>
+    </footer>
+
+    <script>
+        // ── Mobile menu toggle
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('nav-links');
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        });
+
+        // ── Scroll-triggered fade-in
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
+
+        // ── Nav shrink on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('main-nav');
+            nav.classList.toggle('scrolled', window.scrollY > 50);
+        });
+    </script>
+</body>
+</html>

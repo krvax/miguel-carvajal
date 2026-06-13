@@ -1,0 +1,220 @@
+{
+  "en": {
+    "ui": {
+      "title_suffix": "SRE & AI Platform Engineer",
+      "nav_bio": "Bio",
+      "nav_projects": "Projects",
+      "nav_skills": "Stack",
+      "nav_cv": "📄 Resume",
+      "hero_badge": "☁️ SRE & AI Platform Engineer",
+      "hero_greeting": "I'm",
+      "btn_cv": "📄 Download Resume",
+      "projects_title": "Featured Projects",
+      "projects_subtitle": "Production architectures, intelligent agents, and cloud-native labs",
+      "btn_project": "View Project",
+      "skills_title": "Tech Stack",
+      "skills_subtitle": "Tools and platforms I use daily in production",
+      "footer_made_with": "Made with ❤️ in Mexico City",
+      "lang_toggle_url": "?lang=es",
+      "lang_toggle_text": "🇪🇸 ES"
+    },
+    "profile": {
+      "name": "Miguel Ángel Carvajal Ramos",
+      "title": "Senior Site Reliability and Platform Engineer",
+      "email": "krva@ciencias.unam.mx",
+      "bio": "Senior Site Reliability and Platform Engineer with 10+ years operating production systems at scale. Specialized in AWS, Kubernetes, AI/LLM platforms, incident response, automation, and reliability engineering. Experienced building agentic AI systems using Bedrock, LangGraph, MCP, and cloud-native platforms while maintaining production SLOs through automation, observability, and operational excellence.",
+      "social": {
+        "github": "https://github.com/krvax",
+        "linkedin": "https://linkedin.com/in/miguel-carvajal"
+      },
+      "contact": {
+        "phone": "+52 720 805 4403",
+        "location": "Mexico City, MX"
+      }
+    },
+    "projects": [
+      {
+        "id": 1,
+        "title": "AI Code Review Agent",
+        "category": "Project",
+        "description": "Agentic system built with LangGraph + FastAPI + FAISS that performs automated code reviews on PR diffs. Integrates real tool calling (ruff linter, test coverage), RAG over repo conventions, dynamic context trimming, and structured JSON logging. Deployed via Docker Compose with GitHub Actions CI/CD pipeline.",
+        "link": "",
+        "icon": "🚀"
+      }
+    ],
+    "skills": {
+      "Agentic AI & AIOps": [
+        "AWS Bedrock",
+        "MCP (Model Context Protocol)",
+        "LangGraph",
+        "LangChain",
+        "AI Agents",
+        "Agentic Workflows",
+        "AI-assisted Incident Response",
+        "RAG",
+        "Vector Databases",
+        "LangSmith"
+      ],
+      "Infrastructure & DevOps": [
+        "Terraform",
+        "Terragrunt",
+        "Ansible",
+        "GitLab CI/CD",
+        "GitHub Actions",
+        "Jenkins",
+        "Kubernetes (EKS, AKS)",
+        "Helm",
+        "GitOps (ArgoCD)",
+        "Docker"
+      ],
+      "Cloud Platforms": [
+        "AWS (EKS, EC2, RDS, Lambda, CloudFormation, SSM, S3)",
+        "GCP (Vertex AI, BigQuery, Cloud Run, Cloud Storage)",
+        "Azure (AKS, APIM, Entra ID, Log Analytics)",
+        "OCI"
+      ],
+      "Security & CDN": [
+        "Akamai CDN",
+        "Imperva WAF",
+        "SSL/TLS management",
+        "API Gateway security"
+      ],
+      "Release & Incident Management": [
+        "ServiceNow",
+        "PagerDuty",
+        "SLO/SLI/SLA definition",
+        "RCA",
+        "blameless post-mortems",
+        "on-call rotation"
+      ],
+      "Programming": [
+        "Python",
+        "Bash",
+        "JavaScript/React",
+        "FastAPI",
+        "Java",
+        "C#"
+      ],
+      "Monitoring & Observability": [
+        "Datadog",
+        "New Relic",
+        "Grafana",
+        "Prometheus",
+        "CloudWatch",
+        "Splunk",
+        "Azure Monitor",
+        "Log Analytics",
+        "LangSmith"
+      ]
+    }
+  },
+  "es": {
+    "ui": {
+      "title_suffix": "SRE & AI Platform Engineer",
+      "nav_bio": "Bio",
+      "nav_projects": "Proyectos",
+      "nav_skills": "Stack",
+      "nav_cv": "📄 CV",
+      "hero_badge": "☁️ SRE & AI Platform Engineer",
+      "hero_greeting": "Soy",
+      "btn_cv": "📄 Descargar CV",
+      "projects_title": "Proyectos Destacados",
+      "projects_subtitle": "Arquitecturas en producción, agentes inteligentes y laboratorios cloud-native",
+      "btn_project": "Ver Proyecto",
+      "skills_title": "Stack Tecnológico",
+      "skills_subtitle": "Herramientas y plataformas que uso a diario en producción",
+      "footer_made_with": "Hecho con ❤️ en Ciudad de México",
+      "lang_toggle_url": "?lang=en",
+      "lang_toggle_text": "🇺🇸 EN"
+    },
+    "profile": {
+      "name": "Miguel Ángel Carvajal Ramos",
+      "title": "Senior Site Reliability and Platform Engineer",
+      "email": "krva@ciencias.unam.mx",
+      "bio": "Senior Site Reliability and Platform Engineer con más de 10 años operando sistemas en producción a escala. Especializado en AWS, Kubernetes, plataformas AI/LLM, respuesta a incidentes, automatización e ingeniería de confiabilidad. Experiencia construyendo sistemas agénticos con Bedrock, LangGraph y MCP, manteniendo SLOs en producción mediante automatización, observabilidad y excelencia operacional.",
+      "social": {
+        "github": "https://github.com/krvax",
+        "linkedin": "https://linkedin.com/in/miguel-carvajal"
+      },
+      "contact": {
+        "phone": "+52 720 805 4403",
+        "location": "Ciudad de México, MX"
+      }
+    },
+    "projects": [
+      {
+        "id": 1,
+        "title": "AI Code Review Agent",
+        "category": "Proyecto",
+        "description": "Sistema agéntico construido con LangGraph + FastAPI + FAISS que realiza revisiones automatizadas de código sobre PR diffs. Integra tool calling real (ruff linter, cobertura de tests), RAG sobre convenciones del repo, recorte dinámico de contexto y logging estructurado JSON. Desplegado con Docker Compose y pipeline CI/CD con GitHub Actions.",
+        "link": "",
+        "icon": "🚀"
+      }
+    ],
+    "skills": {
+      "Agentic AI & AIOps": [
+        "AWS Bedrock",
+        "MCP (Model Context Protocol)",
+        "LangGraph",
+        "LangChain",
+        "AI Agents",
+        "Agentic Workflows",
+        "Respuesta a incidentes asistida por IA",
+        "RAG",
+        "Vector Databases",
+        "LangSmith"
+      ],
+      "Infraestructura & DevOps": [
+        "Terraform",
+        "Terragrunt",
+        "Ansible",
+        "GitLab CI/CD",
+        "GitHub Actions",
+        "Jenkins",
+        "Kubernetes (EKS, AKS)",
+        "Helm",
+        "GitOps (ArgoCD)",
+        "Docker"
+      ],
+      "Plataformas Cloud": [
+        "AWS (EKS, EC2, RDS, Lambda, CloudFormation, SSM, S3)",
+        "GCP (Vertex AI, BigQuery, Cloud Run, Cloud Storage)",
+        "Azure (AKS, APIM, Entra ID, Log Analytics)",
+        "OCI"
+      ],
+      "Seguridad & CDN": [
+        "Akamai CDN",
+        "Imperva WAF",
+        "Gestión SSL/TLS",
+        "Seguridad en API Gateway"
+      ],
+      "Release & Gestión de Incidentes": [
+        "ServiceNow",
+        "PagerDuty",
+        "Definición SLO/SLI/SLA",
+        "RCA",
+        "post-mortems sin culpa",
+        "rotación on-call"
+      ],
+      "Programación": [
+        "Python",
+        "Bash",
+        "JavaScript/React",
+        "FastAPI",
+        "Java",
+        "C#"
+      ],
+      "Monitoreo & Observabilidad": [
+        "Datadog",
+        "New Relic",
+        "Grafana",
+        "Prometheus",
+        "CloudWatch",
+        "Splunk",
+        "Azure Monitor",
+        "Log Analytics",
+        "LangSmith"
+      ]
+    }
+  }
+}
