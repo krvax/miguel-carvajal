@@ -21,23 +21,20 @@
     "profile": {
       "name": "Miguel Ángel Carvajal Ramos",
       "title": "Senior Site Reliability and Platform Engineer",
-      "email": "krva@ciencias.unam.mx",
-      "bio": "Senior Site Reliability and Platform Engineer with 10+ years operating production systems at scale. Specialized in AWS, Kubernetes, AI/LLM platforms, incident response, automation, and reliability engineering. Experienced building agentic AI systems using Bedrock, LangGraph, MCP, and cloud-native platforms while maintaining production SLOs through automation, observability, and operational excellence.",
-      "social": {
-        "github": "https://github.com/krvax",
-        "linkedin": "https://linkedin.com/in/miguel-carvajal"
-      },
       "contact": {
         "phone": "+52 720 805 4403",
-        "location": "Mexico City, MX"
-      }
+        "email": "krva@ciencias.unam.mx",
+        "location": "Mexico City, MX",
+        "linkedin": "linkedin.com/in/miguel-carvajal"
+      },
+      "summary": "Senior Site Reliability and Platform Engineer with 10+ years operating production systems at scale. Specialized in AWS, Kubernetes, AI/LLM platforms, incident response, automation, and reliability engineering. Experienced building agentic AI systems using Bedrock, LangGraph, MCP, and cloud-native platforms while maintaining production SLOs through automation, observability, and operational excellence.\n"
     },
     "projects": [
       {
         "id": 1,
         "title": "AI Code Review Agent",
         "category": "Project",
-        "description": "Agentic system built with LangGraph + FastAPI + FAISS that performs automated code reviews on PR diffs. Integrates real tool calling (ruff linter, test coverage), RAG over repo conventions, dynamic context trimming, and structured JSON logging. Deployed via Docker Compose with GitHub Actions CI/CD pipeline.",
+        "description": "Agentic system built with LangGraph + FastAPI + FAISS that performs automated code reviews on PR diffs. Integrates real tool calling (ruff linter, test coverage), RAG over repo conventions, dynamic context trimming, and structured JSON logging. Deployed via Docker Compose with GitHub Actions CI/CD pipeline.\n",
         "link": "",
         "icon": "🚀"
       }
@@ -130,23 +127,20 @@
     "profile": {
       "name": "Miguel Ángel Carvajal Ramos",
       "title": "Senior Site Reliability and Platform Engineer",
-      "email": "krva@ciencias.unam.mx",
-      "bio": "Senior Site Reliability and Platform Engineer con más de 10 años operando sistemas en producción a escala. Especializado en AWS, Kubernetes, plataformas AI/LLM, respuesta a incidentes, automatización e ingeniería de confiabilidad. Experiencia construyendo sistemas agénticos con Bedrock, LangGraph y MCP, manteniendo SLOs en producción mediante automatización, observabilidad y excelencia operacional.",
-      "social": {
-        "github": "https://github.com/krvax",
-        "linkedin": "https://linkedin.com/in/miguel-carvajal"
-      },
       "contact": {
         "phone": "+52 720 805 4403",
-        "location": "Ciudad de México, MX"
-      }
+        "email": "krva@ciencias.unam.mx",
+        "location": "Mexico City, MX",
+        "linkedin": "linkedin.com/in/miguel-carvajal"
+      },
+      "summary": "Senior Site Reliability and Platform Engineer with 10+ years operating production systems at scale. Specialized in AWS, Kubernetes, AI/LLM platforms, incident response, automation, and reliability engineering. Experienced building agentic AI systems using Bedrock, LangGraph, MCP, and cloud-native platforms while maintaining production SLOs through automation, observability, and operational excellence.\n"
     },
     "projects": [
       {
         "id": 1,
         "title": "AI Code Review Agent",
-        "category": "Proyecto",
-        "description": "Sistema agéntico construido con LangGraph + FastAPI + FAISS que realiza revisiones automatizadas de código sobre PR diffs. Integra tool calling real (ruff linter, cobertura de tests), RAG sobre convenciones del repo, recorte dinámico de contexto y logging estructurado JSON. Desplegado con Docker Compose y pipeline CI/CD con GitHub Actions.",
+        "category": "Project",
+        "description": "Agentic system built with LangGraph + FastAPI + FAISS that performs automated code reviews on PR diffs. Integrates real tool calling (ruff linter, test coverage), RAG over repo conventions, dynamic context trimming, and structured JSON logging. Deployed via Docker Compose with GitHub Actions CI/CD pipeline.\n",
         "link": "",
         "icon": "🚀"
       }
@@ -159,12 +153,12 @@
         "LangChain",
         "AI Agents",
         "Agentic Workflows",
-        "Respuesta a incidentes asistida por IA",
+        "AI-assisted Incident Response",
         "RAG",
         "Vector Databases",
         "LangSmith"
       ],
-      "Infraestructura & DevOps": [
+      "Infrastructure & DevOps": [
         "Terraform",
         "Terragrunt",
         "Ansible",
@@ -176,27 +170,27 @@
         "GitOps (ArgoCD)",
         "Docker"
       ],
-      "Plataformas Cloud": [
+      "Cloud Platforms": [
         "AWS (EKS, EC2, RDS, Lambda, CloudFormation, SSM, S3)",
         "GCP (Vertex AI, BigQuery, Cloud Run, Cloud Storage)",
         "Azure (AKS, APIM, Entra ID, Log Analytics)",
         "OCI"
       ],
-      "Seguridad & CDN": [
+      "Security & CDN": [
         "Akamai CDN",
         "Imperva WAF",
-        "Gestión SSL/TLS",
-        "Seguridad en API Gateway"
+        "SSL/TLS management",
+        "API Gateway security"
       ],
-      "Release & Gestión de Incidentes": [
+      "Release & Incident Management": [
         "ServiceNow",
         "PagerDuty",
-        "Definición SLO/SLI/SLA",
+        "SLO/SLI/SLA definition",
         "RCA",
-        "post-mortems sin culpa",
-        "rotación on-call"
+        "blameless post-mortems",
+        "on-call rotation"
       ],
-      "Programación": [
+      "Programming": [
         "Python",
         "Bash",
         "JavaScript/React",
@@ -204,7 +198,7 @@
         "Java",
         "C#"
       ],
-      "Monitoreo & Observabilidad": [
+      "Monitoring & Observability": [
         "Datadog",
         "New Relic",
         "Grafana",
